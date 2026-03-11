@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">Developer Portfolio</h2>
+
+<ul>
+<li onclick="showSection('home')">Home</li>
+<li onclick="showSection('profile')">Profile</li>
+<li onclick="showSection('skills')">Skills</li>
+<li onclick="showSection('projects')">Projects</li>
+<li onclick="showSection('contact')">Contact</li>
+</ul>
+
+</nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section id="home" class="section active">
+
+<h1>Welcome to My Developer Portfolio</h1>
+
+<p>This website showcases developer skills and projects built using HTML, CSS and JavaScript.</p>
+
+</section>
+
+
+<!-- PROFILE -->
+
+<section id="profile" class="section">
+
+<h2>Developer Profile</h2>
+
+<img src="images/profile.png" class="profile-img">
+
+<div class="profile-form">
+
+<input id="name" placeholder="Enter your name">
+<input id="role" placeholder="Developer role">
+<input id="experience" placeholder="Years of experience">
+<input id="email" placeholder="Email">
+
+<button onclick="saveProfile()">Save Profile</button>
+
+</div>
+
+<div class="profile-display">
+
+<p><b>Name:</b> <span id="showName"></span></p>
+<p><b>Role:</b> <span id="showRole"></span></p>
+<p><b>Experience:</b> <span id="showExp"></span></p>
+<p><b>Email:</b> <span id="showEmail"></span></p>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills" class="section">
+
+<h2>Developer Skills</h2>
+
+<div class="add-box">
+
+<input id="skillInput" placeholder="Enter new skill">
+
+<button onclick="addSkill()">Add Skill</button>
+
+</div>
+
+<div id="skillsContainer" class="skills">
+
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects" class="section">
+
+<h2>Projects</h2>
+
+<div class="add-box">
+
+<input id="projectTitle" placeholder="Project title">
+<input id="projectDesc" placeholder="Project description">
+
+<button onclick="addProject()">Add Project</button>
+
+</div>
+
+<div id="projectsContainer" class="projects">
+
+<div class="project-card">
+<h3>Portfolio Website</h3>
+<p>A responsive developer portfolio built using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="project-card">
+<h3>Weather App</h3>
+<p>Web application that displays weather information using API.</p>
+</div>
+
+<div class="project-card">
+<h3>Task Manager</h3>
+<p>A simple productivity app to manage daily tasks using JavaScript.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+<h2>Contact</h2>
+
+<p>Email: pchandralekhavarma@gnmail.com</p>
+<p>LinkedIn: https://www.linkedin.com/in/chandra-lekha-varma-087111259/</p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
